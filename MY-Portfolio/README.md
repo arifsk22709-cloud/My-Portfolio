@@ -20,3 +20,5 @@ This repository contains information about my education, skills, projects, inter
 ---
 
 Built with curiosity and a passion for learning.
+
+THIS IS AN INTENTIONAL WRONG CHANGE FOR GIT PRACTICE.
