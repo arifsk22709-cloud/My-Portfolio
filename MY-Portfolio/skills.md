@@ -34,3 +34,4 @@
 - Adaptability
 - Continuous Learning
 - Collaboration
+- Markdown
